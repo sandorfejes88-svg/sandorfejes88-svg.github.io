@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy ��� Dogapp</title>
+<link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+<main class="doc">
+<p class="vissza"><a href="./">← Kutyapp / Dogapp</a></p>
+<h1 id="privacy-policy--kutyapp-formerly-kutyusom-naplója">Privacy
+Policy – Kutyapp (formerly Kutyusom Naplója)</h1>
+<p><strong>Last updated:</strong> December 2026 (version 2.33.0)</p>
+<h2 id="about-the-application">About the application</h2>
+<p>Kutyapp (formerly "Kutyusom Naplója") is an Android and iOS mobile
+application that helps dog owners track their pet's health data, daily
+routines, walks, training and memories.</p>
+<h2 id="the-most-important-thing-to-know">The most important thing to
+know</h2>
+<p><strong>Your diary stays on your device.</strong> Everything you
+record – your dog's name, health data, medical records and results,
+photos, symptoms, walks and memories – is stored <strong>exclusively on
+your own device, in local storage</strong> (Android: SharedPreferences
+and the local file system; iOS: UserDefaults and the app's documents
+directory). There is no user account, no registration, and we operate no
+server that holds your diary in readable form. (If you turn on family
+sharing, an end-to-end encrypted copy of the diary is kept on the relay
+server, which we cannot read either – see section 2/A.)</p>
+<p>The application <strong>does not use analytics tools</strong> (e.g.
+Google Analytics, Firebase), and it <strong>never shares your dog's data
+or your diary with advertisers</strong>, never sells it, and never
+shares it for marketing or profiling purposes.</p>
+<p><strong>The free version shows ads</strong> (Google AdMob, see
+section 7). For ads, Google uses device and advertising identifiers
+based on your consent, which you can change at any time. <strong>With
+Premium there are no ads</strong>, and the ad module does not even
+start.</p>
+<p>Below we describe in detail the features that use a network
+connection, and those that require a permission but send no data
+anywhere. Data from your diary leaves the device only with the AI
+features (sections 4, 4/A and 4/C) and – end-to-end encrypted – with
+family sharing (section 2/A), and only with a premium subscription.</p>
+<hr />
+<h2 id="1-dog-friendly-places-nearby-map-and-location">1. Dog-friendly
+places nearby (map and location)</h2>
+<p>When you open this feature, the application uses the device's
+approximate or precise GPS location to query the Google Places API in
+order to show nearby veterinarians, emergency clinics, dog parks and
+dog-friendly places. The search passes through <strong>our own relay
+server</strong> (Cloudflare Worker), where the Google key is kept safe
+and where the search allowance is tracked (free version: 5 searches,
+plus 3 emergency vet searches; Premium: 30 a day / 60 a month).</p>
+<ul>
+<li><strong>What is sent:</strong> the geographic coordinates at the
+moment of the search, the search keywords, the interface language, and a
+<strong>device key</strong> plus the random AI account identifier to
+track the allowance.</li>
+<li><strong>The device key:</strong> on iOS a random identifier (in the
+device Keychain); on Android a <strong>salted, irreversible
+hash</strong> of the device's ANDROID_ID – the raw identifier never
+leaves the phone. Its only purpose is to prevent the free search
+allowance from being bypassed by reinstalling the app (legitimate
+interest, abuse prevention). Only the <strong>number of
+searches</strong> is stored for the key, never any location.</li>
+<li><strong>What is not sent:</strong> no data about your dog or from
+your diary.</li>
+<li>Location data is used <strong>only for the duration of the
+search</strong> and is <strong>not stored</strong> on any server. The
+phone remembers the result list for up to 24 hours so the same area
+doesn't have to be searched again (vet searches are always fresh).</li>
+<li><strong>How walks are measured is your choice.</strong> By default
+you record a walk with the timer or afterwards, and you enter the
+distance yourself (the step counter only suggests an estimate, see
+section 5, "Step counter"). If you choose "Map walk", the app measures
+your location during that walk – see section 5/A, "Map walk".</li>
+</ul>
+<p>Google's processing of this data is governed by Google's Privacy
+Policy: <a
+href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<h2 id="2-data-sharing-with-another-phone-qr-code--shared-wi-fi">2. Data
+sharing with another phone (QR code + shared Wi-Fi)</h2>
+<p>When you start sharing, the application transfers the selected dog's
+diary to the other phone <strong>directly over the local Wi-Fi
+network</strong>. The data <strong>does not travel over the internet and
+is not sent to any external server</strong> – it stays solely between
+your own two devices. The connection is protected by a single-use,
+short-lived code.</p>
+<h2 id="2a-family-sharing-beta-premium-subscription-only">2/A. Family
+sharing (beta, premium subscription only)</h2>
+<p>If you turn on family sharing for a dog, several phones in your
+family can keep that dog's diary: whatever someone records shows up on
+the others automatically. The feature is optional; if you don't turn it
+on, nothing changes for you.</p>
+<ul>
+<li><strong>End-to-end encryption:</strong> the diary, including photos
+and records, is <strong>encrypted on your phone</strong> (AES-256-GCM)
+before it leaves the device. The key is only on the phones taking part:
+it is passed on by the invite QR code or link, in the part after the
+<code>#</code>, which browsers don't send to the server. <strong>Neither
+we nor the hosting provider can read the diary.</strong> The names given
+to the phones (e.g. "Mum") are stored encrypted too.</li>
+<li><strong>What is on the server:</strong> the latest version of the
+encrypted diary and the encrypted files. In addition, record-keeping
+data: the sharing's random ID, the random IDs of the participating
+phones and a hash of their access tokens, when each phone joined and
+last synced, file sizes and upload times, and the expiry times of
+invites. There is no account, name, email address or phone number.</li>
+<li><strong>What is not sent:</strong> your conversations with the
+assistant, app settings and game progress.</li>
+<li><strong>The data's route:</strong> the app → a relay service run by
+the developer on Cloudflare's infrastructure (Workers, D1 database, R2
+storage; mainly in European data centres). For troubleshooting,
+technical request data (time, path, response code) is kept in
+Cloudflare's logs for a few days at most; it doesn't include the diary's
+content either. Cloudflare: <a
+href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></li>
+<li><strong>How long it is kept:</strong> as long as the sharing exists.
+If the owner of the sharing ends it, <strong>everything is deleted from
+the server immediately</strong>. If no phone syncs for 12 months, the
+server deletes it automatically. Files no longer referenced are deleted
+after 24 hours, expired invites daily.</li>
+<li><strong>Leaving, removal:</strong> anyone who leaves, or whom the
+owner removes, gets no more updates on their phone; the diary already on
+it stays on their device.</li>
+<li><strong>Losing the key:</strong> if every phone taking part is lost,
+the encrypted copy on the server can't be restored (the key was only on
+the phones). That's what backups are for.</li>
+</ul>
+<h2 id="3-subscription-handling">3. Subscription handling</h2>
+<p>The app is free; Premium is a monthly or yearly subscription (new
+subscribers get the first 3 months at a discount). Purchasing and
+verifying the premium subscription is handled entirely by <strong>Google
+Play</strong> (Android) and the <strong>Apple App Store</strong> (iOS).
+The application never sees or stores card or payment details; these are
+handled exclusively by the store.</p>
+<ul>
+<li>Google Play privacy: <a
+href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Apple privacy: <a
+href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+</ul>
+<h2 id="4-ai-generated-weekly-summary-premium-subscription-only">4.
+AI-generated weekly summary (premium subscription only)</h2>
+<p><strong>This feature and the assistant described in section 4/A are
+the two features where data from your diary leaves the device.</strong>
+For that reason we describe them in detail.</p>
+<p>When you open the weekly report screen – with an active premium
+subscription – the application uploads a summary so that an artificial
+intelligence can write a short, connected paragraph about your week.</p>
+<p>The resulting text is stored on your device, and as long as the
+week's figures do not change, <strong>no further request is
+sent</strong> – the screen simply shows the text it already has. If you
+record something new in the meantime (another walk, for example), the
+stored text would no longer match the figures beside it, so a new one is
+requested. The service allows <strong>at most 3 requests per
+installation per day</strong>; beyond that nothing is uploaded and the
+screen appears without AI text.</p>
+<p><strong>What is sent:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The dog's name, breed, age in months</td>
+<td>"Bodri", "Maltese", 84</td>
+</tr>
+<tr class="even">
+<td>Aggregated numbers for the week</td>
+<td>5 walks, 200 minutes, 12.4 km, 6 meal days, 6 active days</td>
+</tr>
+<tr class="odd">
+<td>Comparison figures from the previous week</td>
+<td>3 walks, 150 minutes</td>
+</tr>
+<tr class="even">
+<td>Body weight and weekly change</td>
+<td>8.2 kg, +0.1 kg</td>
+</tr>
+<tr class="odd">
+<td>The <strong>names</strong> of symptoms logged that week</td>
+<td>"Skin itching" (up to 8)</td>
+</tr>
+<tr class="even">
+<td>The <strong>number</strong> of new memories and tricks</td>
+<td>2, 1</td>
+</tr>
+<tr class="odd">
+<td>A random installation identifier</td>
+<td>used solely to limit the daily request count</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What is never sent for the weekly summary:</strong></p>
+<ul>
+<li><strong>Photos</strong> – no image leaves the device for the weekly
+summary</li>
+<li><strong>Microchip number</strong></li>
+<li><strong>The vet's name and contact details</strong></li>
+<li><strong>The owner's name and phone number</strong></li>
+<li><strong>Free-text notes written on symptoms</strong></li>
+<li><strong>GPS data or routes</strong></li>
+<li><strong>Step counts or any motion data</strong></li>
+<li><strong>The dog's sex, neutering status and heat cycle
+history</strong></li>
+<li><strong>Specific dates</strong></li>
+<li>Any account, email or device identifier</li>
+</ul>
+<p>The <strong>installation identifier</strong> is not a device
+identifier and not an advertising ID: it is a random number generated
+the first time you use the application, it exists only within this app,
+and it disappears permanently when the app is deleted. Its sole purpose
+is to allow the daily request count to be limited.</p>
+<p><strong>The path the data takes:</strong> the application → an
+intermediary service operated by the developer (Cloudflare Workers) →
+the Anthropic (Claude) API. The intermediary service <strong>does not
+store the uploaded summary</strong>; it keeps only a daily counter
+against the installation identifier, which is deleted automatically
+after at most two days. The returned text is stored on your device.</p>
+<p>Privacy policies of the services involved:</p>
+<ul>
+<li>Anthropic: <a
+href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+<li>Cloudflare: <a
+href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></li>
+</ul>
+<p><strong>If there is no internet connection or the service is
+unavailable, the weekly report still works</strong> – in that case the
+application shows text calculated on your own device. The AI layer is an
+addition, not a requirement.</p>
+<h2 id="4a-assistant-and-result-reading-premium-subscription-only">4/A.
+Assistant and result reading (premium subscription only)</h2>
+<p>The assistant answers your questions about your dog, based on what
+you have recorded in the diary. Result reading creates a short summary
+from a photo or PDF attached to the medical record and collects the lab
+values. Both are powered by the Claude artificial intelligence
+(Anthropic).</p>
+<p><strong>We ask for separate consent before first use</strong>,
+describing what is sent. You can withdraw consent at any time in the
+assistant's menu; we then ask again before your next question. If you do
+not consent, nothing is sent, and the rest of the diary works
+unchanged.</p>
+<p><strong>What is sent when you ask a question:</strong></p>
+<ul>
+<li>the dog's name, breed, sex, neutering status, age, birth month and
+target weight;</li>
+<li>your diary entries with their dates: weight, vaccinations and
+protections, medications, medication reminders and the doses you ticked,
+symptoms with the notes you wrote, medical record cases and entries
+(text, lab values, read summaries, and the vet's or clinic's name if you
+typed it into an entry), weekly walk totals, daily routine counts,
+calendar events, heat cycles and tricks;</li>
+<li>the previous messages of the conversation (at most the last
+20);</li>
+<li>a random installation identifier (see section 4), to limit the daily
+request count.</li>
+</ul>
+<p>Nothing is sent from topics you switched off under Customise.</p>
+<p><strong>Photos and PDFs are sent in two cases only:</strong> when you
+ask about a specific medical record case (then the case's photos and
+PDFs, and the photos of the symptoms linked to the case; the first photo
+and the most recent ones, up to 20 MB), or when you ask for an
+attachment to be read (then only that file).</p>
+<p><strong>What is never sent:</strong> the microchip number, the
+owner's name and phone number, the vet's name and contact details from
+the profile, walk GPS routes and favourite places, file names, step
+counts, or any account, email or device identifier.</p>
+<p><strong>The path the data takes:</strong> the same as in section 4:
+the application → an intermediary service operated by the developer
+(Cloudflare Workers) → the Anthropic (Claude) API. The intermediary
+service <strong>does not store your question, your dog's data or the
+files</strong>; it keeps only the daily request counter for the
+installation identifier (for at most two days) and the service's total
+daily and monthly cost, the latter without any identifier. Anthropic
+processes requests under its own privacy policy (see the link in section
+4).</p>
+<p><strong>Conversations</strong> are stored on your device as part of
+the dog's diary, so they are included in the backup and in
+phone-to-phone transfer. You can delete them with "New
+conversation".</p>
+<p><strong>Important:</strong> the assistant informs; it does not
+diagnose, does not prescribe or change medication, and does not replace
+the vet.</p>
+<h2 id="4b-sharing-with-your-own-ai-app">4/B. Sharing with your own AI
+app</h2>
+<p>With "Discuss with my own AI" you can put your dog's records into a
+text file and <strong>share it yourself</strong>, through the phone's
+share menu, with an app you choose (for example ChatGPT, Gemini, Copilot
+or Claude), or copy the text. In this case the data <strong>does not
+pass through our service</strong>; the file is received by the provider
+of the app you choose, and its own privacy policy applies.</p>
+<ul>
+<li><strong>What the file contains:</strong> the same as for the
+assistant described in section 4/A (without topics switched off under
+Customise), with a short introduction. For a medical record case, if you
+choose, the case's photos and results, and the photos of linked symptoms
+as well (at most 10, the most recent).</li>
+<li><strong>What is never included:</strong> the microchip number, the
+owner's name and phone number, the vet's contact details from the
+profile, walk GPS routes and favourite places.</li>
+<li>The feature is free and needs no separate consent, because you start
+each share yourself.</li>
+</ul>
+<h2 id="4c-tell-me--logging-by-voice-premium-subscription-only">4/C.
+"Tell me" – logging by voice (premium subscription only)</h2>
+<p>With "Tell me" you can say or type what happened with your dog, and
+the app suggests diary entries from it. <strong>Nothing is added to your
+diary without your approval.</strong></p>
+<ul>
+<li><strong>Dictation:</strong> your phone's own speech recognition
+turns your voice into text (Apple's on iOS; on Android the phone's
+speech service, which may use its provider's servers). We never receive
+or store the audio. The microphone only listens while you dictate; the
+permission is optional, and typing works too.</li>
+<li><strong>What is sent:</strong> the (editable) text you said, your
+dog's name, the current time, the interface language, the list of
+enabled diary topics, and the names and times of active medication
+reminders – so the model knows what it can log. If you start it from a
+medical record case, also the case title and the affected body part (so
+the entry fits the case). No other diary data is sent.</li>
+<li><strong>The path the data takes:</strong> the same as in section 4
+(Cloudflare Workers intermediary → Anthropic, Claude). The intermediary
+does not store the text; it keeps only the daily request counter (for at
+most two days) and the total cost without any identifier.</li>
+</ul>
+<h2 id="5-step-counter-motion-data">5. Step counter (motion data)</h2>
+<p><strong>This feature uses no network: motion data never leaves your
+device.</strong> We describe it separately because it requires a
+permission, and the stores classify it as health and fitness data.</p>
+<p>If you start a walk with the timer, the application reads your
+device's built-in step counter <strong>once at the start and once at the
+end</strong> of the walk. From the difference it estimates the distance
+covered and <strong>offers it in an editable field</strong> – you are
+free to change or clear it.</p>
+<ul>
+<li><strong>We do not run in the background</strong> and keep no
+continuous sensor listener; only those two readings happen.</li>
+<li><strong>We do not collect continuous activity or motion
+data</strong>, and we do not even store the raw step count.</li>
+<li><strong>We do not use location</strong> to determine the
+distance.</li>
+<li><strong>We do not use Health Connect</strong> and do not read or
+write health data from or to other applications.</li>
+<li>Only the <strong>distance you confirm (in km)</strong> is saved to
+the diary on your device, along with a derived, <strong>personal stride
+length (in metres)</strong> learned from your corrections so that the
+next estimate is closer.</li>
+<li>This data is <strong>not included in the AI features</strong>
+either, and it is not used for advertising, analytics or profiling.</li>
+</ul>
+<p><strong>The permission is optional.</strong> If you decline it, or
+your device has no step counter sensor, every other feature works
+unchanged – the distance field simply stays empty and you fill it in by
+hand. We ask at most once and never ask again after a refusal.</p>
+<h2 id="5a-map-walk-gps">5/A. Map walk (GPS)</h2>
+<p>The "Map walk" feature uses location only when you start a walk in
+map mode. During the walk the app records your route and calculates the
+distance and duration. The screen may be locked; on Android a "Walk in
+progress" notification is shown, on iOS the system's location indicator.
+Measuring stops when you finish or stop the walk.</p>
+<ul>
+<li><strong>What we store:</strong> the simplified route, distance,
+duration, and the "favourite places" where you spent longer during
+walks. All of it is stored on your phone only, as part of your
+diary.</li>
+<li><strong>What is never sent anywhere:</strong> the route and
+favourite places are not uploaded to any server and are not included in
+the AI features.</li>
+<li><strong>Sharing:</strong> the shareable walk card shows only a
+drawing of the route, with no map, street or city name, so your home
+location is not revealed.</li>
+<li><strong>Backup and transfer:</strong> the route and favourite places
+are part of the backup and of phone-to-phone transfer (QR), like the
+rest of the diary.</li>
+<li><strong>Map display:</strong> the map is displayed by Google Maps,
+which requires a network connection. Google's privacy policy applies to
+the map provider (see section 1).</li>
+<li><strong>Permission:</strong> location permission is requested when
+you start your first map walk. It is optional: without it the timer and
+manual logging keep working. You can revoke it any time in the device
+settings.</li>
+<li><strong>Deleting:</strong> deleting a walk deletes its route;
+favourite places can be renamed and hidden separately.</li>
+</ul>
+<h2 id="5b-medical-record-and-medication-reminders">5/B. Medical record
+and medication reminders</h2>
+<p><strong>These features use no network</strong> (except when you use
+the assistant or result reading, see section 4/A).</p>
+<ul>
+<li><strong>Medical record:</strong> cases, entries, lab values and the
+attached photos and PDFs are stored on the device, in the app's own
+folder, and are part of the backup and of phone-to-phone transfer.
+Deleting an attachment or entry deletes its file too.</li>
+<li><strong>Medication reminders:</strong> dosing plans and the doses
+you tick are stored on the device; reminders are scheduled locally by
+the phone, and the notification buttons ("Given", "In 10 min", "Skip")
+are handled by the phone as well. Nothing is sent to a server.</li>
+<li><strong>Vet summary (PDF):</strong> if you create and share it,
+sharing is your decision and happens through the system share menu.</li>
+</ul>
+<h2 id="6-opening-our-social-media-pages">6. Opening our social media
+pages</h2>
+<p>The Facebook and TikTok buttons at the bottom of the Profile and home
+screens open the corresponding app or website. <strong>No data about you
+or your dog is sent when you do this</strong> – the application simply
+opens an address. From that point on, the opened service's own privacy
+practices apply:</p>
+<ul>
+<li>Meta (Facebook): <a
+href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a></li>
+<li>TikTok: <a
+href="https://www.tiktok.com/legal/privacy-policy">https://www.tiktok.com/legal/privacy-policy</a></li>
+</ul>
+<h2 id="7-ads-in-the-free-version-google-admob">7. Ads in the free
+version (Google AdMob)</h2>
+<p>In the free version a banner is shown at the bottom of the main
+screens, and in the game you can choose to watch a rewarded video (+5
+levels). Ads are provided by <strong>Google AdMob</strong> (Google
+Ireland Limited).</p>
+<ul>
+<li><strong>Consent:</strong> in the European Economic Area and the
+United Kingdom, Google's consent tool (UMP) asks for your consent on
+first launch. On iOS, Apple's "Allow tracking" (ATT) prompt may follow.
+If you don't consent, you may see non-personalised ads.</li>
+<li><strong>What Google may process:</strong> device data (e.g. model,
+operating system, language), IP address, the advertising identifier
+(Android: Advertising ID; iOS: IDFA, only with permission) and
+interactions with ads, to show and measure ads.</li>
+<li><strong>What we never share:</strong> your dog's data, your diary,
+your photos, your location.</li>
+<li><strong>Changing your consent:</strong> Profile → Settings →
+<em>Privacy settings (ads)</em>. On iOS you can also withdraw tracking
+permission in Settings → Privacy → Tracking; on Android you can delete
+or reset the advertising ID in the system settings.</li>
+<li><strong>With Premium</strong> there are no ads, and the ad module
+does not start.</li>
+</ul>
+<p>Google's data practices: <a
+href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>
+and <a
+href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<hr />
+<h2 id="permissions">Permissions</h2>
+<h3 id="android">Android</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Permission</th>
+<th>Why it is needed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RECORD_AUDIO</td>
+<td>To dictate in "Tell me", only while you are dictating. Audio is not
+stored. Can be declined</td>
+</tr>
+<tr class="even">
+<td>CAMERA</td>
+<td>To take photos for the symptom diary, memories and medical record,
+and to scan the data-sharing and family-invite QR codes</td>
+</tr>
+<tr class="odd">
+<td>READ_MEDIA_IMAGES / READ_MEDIA_VIDEO /
+READ_MEDIA_VISUAL_USER_SELECTED</td>
+<td>To pick existing photos from your gallery</td>
+</tr>
+<tr class="even">
+<td>READ_EXTERNAL_STORAGE</td>
+<td>To access photos on older Android versions</td>
+</tr>
+<tr class="odd">
+<td>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</td>
+<td>For the "Dog-friendly places nearby" feature while it is in use, and
+to measure the route of a map walk</td>
+</tr>
+<tr class="even">
+<td>FOREGROUND_SERVICE / FOREGROUND_SERVICE_LOCATION</td>
+<td>To keep measuring a map walk with the screen locked, with a "Walk in
+progress" notification; only during a walk you started</td>
+</tr>
+<tr class="odd">
+<td>ACTIVITY_RECOGNITION</td>
+<td>To estimate the distance offered at the end of a walk, from two
+readings of the built-in step counter. Motion data never leaves the
+device. Can be declined</td>
+</tr>
+<tr class="even">
+<td>INTERNET</td>
+<td>To load the map, nearby places, the AI summary, the assistant and
+(in the free version) ads</td>
+</tr>
+<tr class="odd">
+<td>AD_ID (com.google.android.gms.permission.AD_ID)</td>
+<td>For ads in the free version (Google AdMob), see section 7. Not used
+with Premium</td>
+</tr>
+<tr class="even">
+<td>ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE</td>
+<td>For sharing with another phone: detecting the shared Wi-Fi
+connection</td>
+</tr>
+<tr class="odd">
+<td>POST_NOTIFICATIONS</td>
+<td>To show reminders (protection expiry, events, medication reminders,
+weekly summary)</td>
+</tr>
+<tr class="even">
+<td>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</td>
+<td>So reminders arrive at the time you set</td>
+</tr>
+<tr class="odd">
+<td>RECEIVE_BOOT_COMPLETED</td>
+<td>So reminders survive a device restart</td>
+</tr>
+<tr class="even">
+<td>WAKE_LOCK</td>
+<td>For reliable delivery of notifications</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ios">iOS</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Permission</th>
+<th>Why it is needed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Camera</td>
+<td>To take photos for the profile, memories, symptom diary and medical
+record, and to scan the data-sharing and family-invite QR codes</td>
+</tr>
+<tr class="even">
+<td>Photo library</td>
+<td>To pick existing images, and to save exported documents</td>
+</tr>
+<tr class="odd">
+<td>Location</td>
+<td>For the "Dog-friendly places nearby" feature and to measure map
+walks; in the background only during a walk you started</td>
+</tr>
+<tr class="even">
+<td>Local network</td>
+<td>For direct data sharing with another phone</td>
+</tr>
+<tr class="odd">
+<td>Motion &amp; fitness</td>
+<td>To estimate the distance offered at the end of a walk, from two
+readings of the built-in step counter. Motion data never leaves the
+device. Can be declined</td>
+</tr>
+<tr class="even">
+<td>Microphone and speech recognition</td>
+<td>To dictate in "Tell me", only while you are dictating. Can be
+declined</td>
+</tr>
+<tr class="odd">
+<td>Notifications</td>
+<td>To show reminders (including medication reminders)</td>
+</tr>
+<tr class="even">
+<td>Tracking (App Tracking Transparency)</td>
+<td>Free version only: for more personalised ads. You can refuse; you
+then see non-personalised ads</td>
+</tr>
+</tbody>
+</table>
+<p>The application requests each permission only when you use the
+relevant feature, and any of them can be declined – in that case only
+the affected feature becomes unavailable, and the rest of the diary
+continues to work.</p>
+<h2 id="deleting-and-managing-your-data">Deleting and managing your
+data</h2>
+<p>Because your diary lives on your own device, it is entirely under
+your control:</p>
+<ul>
+<li><strong>Deletion:</strong> uninstalling the application, or clearing
+the app's data in system settings, permanently removes everything.</li>
+<li><strong>Backup and portability:</strong> the Profile → Backup
+feature lets you export and restore your data at any time.</li>
+<li><strong>Family sharing:</strong> you can leave at any time on the
+Family sharing screen; as the owner you can end the sharing, and then
+everything is deleted from the server immediately.</li>
+<li><strong>For the AI features</strong> no record is created on our
+side from which you or your dog could be identified; the daily counter
+attached to the installation identifier deletes itself after at most two
+days. Your assistant conversations are on your device and can be deleted
+with "New conversation".</li>
+<li><strong>The stride length learned from the step counter</strong>
+also lives on your device and disappears when the app is deleted. You
+can revoke the permission at any time in system settings – after that we
+no longer offer a distance.</li>
+</ul>
+<p>If you have questions or requests regarding your data, write to the
+email address below.</p>
+<h2 id="childrens-privacy">Children's privacy</h2>
+<p>The application does not collect data from children under 13 and is
+not directed specifically at children.</p>
+<h2 id="changes-to-this-policy">Changes to this policy</h2>
+<p>If a future feature introduces new data processing, we will update
+this policy and change the "Last updated" date above. We will also
+inform you in the application about any significant change.</p>
+<h2 id="contact">Contact</h2>
+<p>If you have any questions about this privacy policy, please contact
+the application's developer:</p>
+<p><strong>Fejes Sándor</strong> <a
+href="mailto:sandorfejes88@gmail.com">sandorfejes88@gmail.com</a></p>
+<hr />
+<p><em>This privacy policy has been prepared in accordance with the
+requirements of the Google Play Store and the Apple App Store.</em></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adatv��delmi nyilatkozat ��� Kutyapp</title>
+<link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+<main class="doc">
+<p class="vissza"><a href="./">← Kutyapp / Dogapp</a></p>
+<h1
+id="adatvédelmi-nyilatkozat--kutyapp-korábban-kutyusom-naplója">Adatvédelmi
+Nyilatkozat – Kutyapp (korábban Kutyusom Naplója)</h1>
+<p><strong>Utolsó frissítés:</strong> 2026. december (2.33.0-s
+verzió)</p>
+<h2 id="az-alkalmazásról">Az alkalmazásról</h2>
+<p>A Kutyapp (korábbi nevén: Kutyusom Naplója) Android és iOS
+mobilalkalmazás, amely segít a kutyatulajdonosoknak nyilvántartani
+kedvencük egészségügyi adatait, napi rutinjait, sétáit, tréningjeit és
+emlékeit.</p>
+<h2 id="a-legfontosabb-tudnivaló">A legfontosabb tudnivaló</h2>
+<p><strong>A naplód a te eszközödön marad.</strong> Minden, amit
+rögzítesz – a kutya neve, egészségügyi adatai, kórlapja és leletei,
+fotók, tünetek, séták, emlékek – <strong>kizárólag a saját készülékeden,
+helyi tárolóban</strong> kerül mentésre (Android: SharedPreferences és
+helyi fájlrendszer; iOS: UserDefaults és az app dokumentum-könyvtára).
+Nincs felhasználói fiók, nincs regisztráció, és nincs olyan szerverünk,
+amelyen a naplód olvasható formában tárolva lenne. (Ha bekapcsolod a
+családi megosztást, a napló végpontok között titkosított másolata a
+közvetítő szerveren van, amelyet mi sem tudunk olvasni – lásd a 2/A.
+pontot.)</p>
+<p>Az alkalmazás <strong>nem használ analitikai eszközöket</strong> (pl.
+Google Analytics, Firebase), és <strong>a kutyád adatait, a naplódat
+soha nem adja át hirdetőknek</strong>, nem adja el és nem osztja meg
+marketing- vagy profilozási célból.</p>
+<p><strong>Az ingyenes verzióban hirdetések jelennek meg</strong>
+(Google AdMob, lásd a 7. pontot). A hirdetésekhez a Google a
+hozzájárulásod alapján használ eszköz- és hirdetési azonosítót; a
+hozzájárulást bármikor módosíthatod. <strong>Prémium előfizetéssel nincs
+hirdetés</strong>, és a hirdetési modul el sem indul.</p>
+<p>Az alábbiakban tételesen ismertetjük azokat a funkciókat, amelyek
+hálózati kapcsolatot használnak, valamint azokat, amelyek engedélyt
+kérnek, de adatot nem küldenek sehova. A naplóból származó adat csak az
+AI-funkcióknál (4., 4/A. és 4/C. pont) és – végpontok között titkosítva
+– a családi megosztásnál (2/A. pont) hagyja el a készüléket, és csak
+prémium előfizetéssel.</p>
+<hr />
+<h2 id="1-kutyabarát-helyek-a-közelben-térkép-és-helymeghatározás">1.
+Kutyabarát helyek a közelben (térkép és helymeghatározás)</h2>
+<p>Ha megnyitod ezt a funkciót, az alkalmazás az eszköz hozzávetőleges
+vagy pontos GPS-helyzetét felhasználva a Google Places API
+szolgáltatáshoz fordul, hogy megmutassa a közeledben lévő
+állatorvosokat, ügyeleteket, kutyafuttatókat és kutyabarát helyeket. A
+keresés <strong>a saját közvetítő szerverünkön</strong> (Cloudflare
+Worker) halad át, ahol a Google-kulcs biztonságban van, és ahol a
+keresési keretet (ingyenes verzióban 5 keresés, plusz 3 vészhelyzeti
+állatorvos-keresés; Prémiummal napi 30 / havi 60) nyilvántartjuk.</p>
+<ul>
+<li><strong>Ami felmegy:</strong> a keresés pillanatában érvényes
+földrajzi koordináta, a keresési kulcsszavak, a felület nyelve, valamint
+egy <strong>eszközkulcs</strong> és az AI-számla véletlen azonosítója a
+keret nyilvántartásához.</li>
+<li><strong>Az eszközkulcs:</strong> iOS-en egy véletlen azonosító (a
+készülék Keychainjében), Androidon a készülék ANDROID_ID azonosítójának
+<strong>sóval képzett, visszafejthetetlen lenyomata</strong> – a nyers
+azonosító nem hagyja el a telefont. Célja kizárólag az, hogy az ingyenes
+keresési keretet ne lehessen az alkalmazás újratelepítésével megkerülni
+(jogos érdek, visszaélés megelőzése). A szerveren csak a kulcshoz
+tartozó <strong>keresésszám</strong> tárolódik, helyadat nem.</li>
+<li><strong>Ami nem megy fel:</strong> semmilyen adat a kutyádról vagy a
+naplódból.</li>
+<li>A helyadatot <strong>csak a keresés idejére</strong> használjuk, és
+<strong>nem tároljuk</strong> szerveren. A találati listát a telefon
+legfeljebb 24 óráig megjegyzi, hogy ugyanazon a környéken ne kelljen
+újra keresni (az állatorvos-keresés mindig friss).</li>
+<li><strong>A séta mérése a te döntésed.</strong> Alapesetben a sétát
+stopperrel vagy utólag rögzíted, és a távolságot te adod meg (a
+lépésszámláló ehhez becslést ajánl, lásd az „5. Lépésszámláló" pontot).
+Ha viszont a „Térképes séta" módot választod, az alkalmazás a séta alatt
+méri a helyzetedet – lásd az „5/A. Térképes séta" pontot.</li>
+</ul>
+<p>A Google általi adatkezelésre a Google adatvédelmi szabályzata
+vonatkozik: <a
+href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<h2 id="2-adatmegosztás-másik-telefonnal-qr-kód--közös-wi-fi">2.
+Adatmegosztás másik telefonnal (QR-kód + közös Wi-Fi)</h2>
+<p>Ha elindítod a megosztást, az alkalmazás a kiválasztott kutya
+naplóját <strong>közvetlenül a helyi Wi-Fi-hálózaton</strong> továbbítja
+a másik telefonra. Az adat <strong>nem halad át az interneten és nem
+kerül külső szerverre</strong> – kizárólag a saját két eszközöd között
+marad. A kapcsolatot egyszer használatos, rövid életű kód védi.</p>
+<h2 id="2a-családi-megosztás-béta-csak-prémium-előfizetéssel">2/A.
+Családi megosztás (béta, csak prémium előfizetéssel)</h2>
+<p>Ha egy kutyánál bekapcsolod a családi megosztást, a kutya naplóját a
+család több telefonja is vezetheti: amit valaki rögzít, a többieknél
+magától megjelenik. A funkció nem kötelező; aki nem kapcsolja be, annál
+semmi nem változik.</p>
+<ul>
+<li><strong>Végpontok közötti titkosítás:</strong> a napló a fotókkal és
+leletekkel együtt <strong>a telefonodon titkosítódik</strong>
+(AES-256-GCM), mielőtt elhagyja a készüléket. A kulcs csak a
+megosztásban részt vevő telefonokon van: a meghívó QR-kódja vagy linkje
+viszi át, a link <code>#</code> utáni részében, amelyet a böngésző nem
+küld el a szervernek. <strong>A naplót sem mi, sem a tárhelyszolgáltató
+nem tudja olvasni.</strong> A telefonoknak adott nevek (pl. „Anya") is
+titkosítva tárolódnak.</li>
+<li><strong>Ami a szerveren van:</strong> a titkosított napló legutóbbi
+változata és a titkosított fájlok. Ezen felül nyilvántartási adatok: a
+megosztás véletlen azonosítója, a részt vevő telefonok véletlen
+azonosítója és belépési tokenjük lenyomata, a csatlakozás és az utolsó
+szinkronizálás ideje, a fájlok mérete és feltöltési ideje, valamint a
+meghívók lejárati ideje. Fiók, név, e-mail-cím vagy telefonszám
+nincs.</li>
+<li><strong>Ami nem megy fel:</strong> az asszisztenssel folytatott
+beszélgetések, az alkalmazás beállításai és a játékok állása.</li>
+<li><strong>Az adat útja:</strong> az alkalmazás → a fejlesztő által
+üzemeltetett közvetítő szolgáltatás a Cloudflare infrastruktúráján
+(Workers, D1 adatbázis, R2 tárhely; elsősorban európai adatközpontban).
+A hibakereséshez a kérések technikai adatai (időpont, útvonal,
+válaszkód) legfeljebb néhány napig megmaradnak a Cloudflare naplójában;
+a napló tartalmát ezek sem tartalmazzák. Cloudflare: <a
+href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></li>
+<li><strong>Meddig marad meg:</strong> amíg a megosztás él. Ha a
+megosztás gazdája megszünteti, a szerverről <strong>azonnal törlődik
+minden</strong>. Ha 12 hónapig egyik telefon sem szinkronizál, a szerver
+magától törli. A már nem hivatkozott fájlok 24 óra után, a lejárt
+meghívók naponta törlődnek.</li>
+<li><strong>Kilépés, eltávolítás:</strong> aki kilép, vagy akit a gazda
+eltávolít, annak a telefonjára több frissítés nem érkezik; a nála már
+meglévő napló a készülékén marad.</li>
+<li><strong>Kulcs elvesztése:</strong> ha a megosztásban részt vevő
+összes telefon elveszik, a szerveren lévő titkosított példány nem
+állítható vissza (a kulcs csak a telefonokon volt). Erre a biztonsági
+mentés való.</li>
+</ul>
+<h2 id="3-előfizetés-kezelése">3. Előfizetés kezelése</h2>
+<p>Az alkalmazás ingyenes; a Prémium havi vagy éves előfizetés (új
+előfizetőknek az első 3 hónap kedvezményes áron). A prémium előfizetés
+vásárlását és ellenőrzését teljes egészében a <strong>Google
+Play</strong> (Android), illetve az <strong>Apple App Store</strong>
+(iOS) végzi. Az alkalmazás soha nem lát és nem tárol bankkártya- vagy
+fizetési adatot; ezeket kizárólag az áruház kezeli.</p>
+<ul>
+<li>Google Play adatvédelem: <a
+href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Apple adatvédelem: <a
+href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+</ul>
+<h2 id="4-ai-alapú-heti-összefoglaló-csak-prémium-előfizetéssel">4.
+AI-alapú heti összefoglaló (csak prémium előfizetéssel)</h2>
+<p><strong>Ez és a 4/A. pontban leírt asszisztens az a két funkció,
+amelynél a naplódból származó adat elhagyja a készüléket.</strong> Ezért
+részletesen leírjuk.</p>
+<p>A heti jelentés képernyő megnyitásakor – prémium előfizetés esetén –
+az alkalmazás egy összesítést küld fel, hogy abból egy mesterséges
+intelligencia rövid, összefüggő szöveget fogalmazzon a hetetekről.</p>
+<p>Az elkészült szöveget a készüléked eltárolja, és amíg a hét számai
+nem változnak, <strong>nem küldünk fel újabb kérést</strong> – a
+képernyő ilyenkor a már meglévő szöveget mutatja. Ha közben újabb adatot
+rögzítesz (például még egy sétát), a szöveg elavulna a mellette lévő
+számokhoz képest, ezért ilyenkor új szöveget kérünk. A szolgáltatás
+<strong>telepítésenként naponta legfeljebb 3 kérést</strong> enged;
+efölött nem küldünk fel semmit, és a képernyő AI-szöveg nélkül jelenik
+meg.</p>
+<p><strong>Ami felmegy:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Adat</th>
+<th>Példa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A kutya neve, fajtája, kora hónapban</td>
+<td>„Bodri", „Máltai selyemkutya", 84</td>
+</tr>
+<tr class="even">
+<td>A hét összesített számai</td>
+<td>5 séta, 200 perc, 12,4 km, 6 étkezésnap, 6 aktív nap</td>
+</tr>
+<tr class="odd">
+<td>Az előző heti összehasonlító számok</td>
+<td>3 séta, 150 perc</td>
+</tr>
+<tr class="even">
+<td>Testsúly és a heti változás</td>
+<td>8,2 kg, +0,1 kg</td>
+</tr>
+<tr class="odd">
+<td>A héten rögzített tünetek <strong>neve</strong></td>
+<td>„Bőrviszketés" (legfeljebb 8 db)</td>
+</tr>
+<tr class="even">
+<td>Új emlékek és trükkök <strong>száma</strong></td>
+<td>2, 1</td>
+</tr>
+<tr class="odd">
+<td>Egy véletlen telepítés-azonosító</td>
+<td>csak a napi kérésszám korlátozásához</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ami a heti összefoglalóhoz soha nem megy fel:</strong></p>
+<ul>
+<li><strong>Fotók</strong> – a heti összefoglalóhoz semmilyen kép nem
+hagyja el a készüléket</li>
+<li><strong>Mikrochip-szám</strong></li>
+<li><strong>Az állatorvos neve és elérhetősége</strong></li>
+<li><strong>A gazdi neve és telefonszáma</strong></li>
+<li><strong>A tünetekhez írt szabad szöveges megjegyzések</strong></li>
+<li><strong>GPS-adat vagy útvonal</strong></li>
+<li><strong>Lépésszám vagy bármilyen mozgásadat</strong></li>
+<li><strong>A kutya ivara (kan/szuka), ivartalanítási állapota és a
+tüzelési előzmények</strong></li>
+<li><strong>Konkrét dátumok</strong></li>
+<li>Semmilyen fiók-, e-mail- vagy eszközazonosító adat</li>
+</ul>
+<p>A <strong>telepítés-azonosító</strong> nem eszközazonosító és nem
+reklám-ID: az alkalmazás első használatakor generált véletlen szám,
+amely kizárólag ebben az alkalmazásban él, és az app törlésével
+véglegesen eltűnik. Egyetlen célja, hogy a szolgáltatás napi kérésszámát
+korlátozni lehessen.</p>
+<p><strong>Az adat útja:</strong> az alkalmazás → a fejlesztő által
+üzemeltetett közvetítő szolgáltatás (Cloudflare Workers) → az Anthropic
+(Claude) API. A közvetítő szolgáltatás <strong>a felküldött összesítést
+nem tárolja</strong>; kizárólag egy napi számlálót tart nyilván a
+telepítés-azonosítóhoz, amely legfeljebb két nap után automatikusan
+törlődik. A visszakapott szöveget az alkalmazás a te készülékeden
+tárolja.</p>
+<p>Az érintett szolgáltatók adatkezelése:</p>
+<ul>
+<li>Anthropic: <a
+href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+<li>Cloudflare: <a
+href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></li>
+</ul>
+<p><strong>Ha nincs internetkapcsolat vagy a szolgáltatás nem elérhető,
+a heti jelentés akkor is működik</strong> – ilyenkor az alkalmazás a
+saját, készüléken számolt szövegét mutatja. Az AI-réteg kiegészítés, nem
+feltétel.</p>
+<h2
+id="4a-asszisztens-és-lelet-kiolvasás-csak-prémium-előfizetéssel">4/A.
+Asszisztens és lelet-kiolvasás (csak prémium előfizetéssel)</h2>
+<p>Az asszisztens a kutyádról feltett kérdésekre válaszol, a naplóban
+rögzített adatok alapján. A lelet-kiolvasás a kórlaphoz csatolt fotóból
+vagy PDF-ből készít rövid összefoglalót és kigyűjti a laborértékeket.
+Mindkettőt a Claude mesterséges intelligencia (Anthropic) működteti.</p>
+<p><strong>Az első használat előtt külön hozzájárulást kérünk</strong>,
+amely leírja, mi megy fel. A hozzájárulást az asszisztens menüjében
+bármikor visszavonhatod; ezután a következő kérdés előtt újra
+megkérdezzük. Ha nem járulsz hozzá, semmi nem megy fel, és a napló többi
+része változatlanul működik.</p>
+<p><strong>Ami felmegy, amikor kérdezel:</strong></p>
+<ul>
+<li>a kutya neve, fajtája, ivara, ivartalanítása, kora, születési
+hónapja és célsúlya;</li>
+<li>a naplód bejegyzései dátummal: súly, oltások és védelmek,
+gyógyszerek, a gyógyszer-emlékeztetők és a beadások jelölése, tünetek a
+hozzájuk írt megjegyzéssel, a kórlap esetei és bejegyzései (szöveg,
+laborértékek, a kiolvasott összefoglalók, és az állatorvos vagy rendelő
+neve, ha a bejegyzésbe beírtad), a séták heti összesítése, a napi rutin
+számai, a naptári események, a tüzelés és a trükkök;</li>
+<li>a beszélgetés előző üzenetei (legfeljebb az utolsó 20);</li>
+<li>egy véletlen telepítés-azonosító (lásd a 4. pontot), a napi
+kérésszám korlátozásához.</li>
+</ul>
+<p>A Testreszabásban kikapcsolt témákból semmi nem megy fel.</p>
+<p><strong>Fotó és PDF csak két esetben megy fel:</strong> ha egy
+konkrét kórlap-esetről kérdezel (ilyenkor az eset fotói és PDF-jei,
+valamint az esethez kapcsolt tünetek fotói; a legelső fotó és a
+legfrissebbek, legfeljebb 20 MB), vagy ha egy csatolmány kiolvasását
+kéred (ilyenkor csak az a fájl).</p>
+<p><strong>Ami soha nem megy fel:</strong> a mikrochipszám, a gazdi neve
+és telefonszáma, a profilban megadott állatorvos neve és elérhetősége, a
+séták GPS-útvonala és a kedvenc helyek, a fájlok nevei, a lépésszám,
+valamint semmilyen fiók-, e-mail- vagy eszközazonosító adat.</p>
+<p><strong>Az adat útja:</strong> ugyanaz, mint a 4. pontban: az
+alkalmazás → a fejlesztő által üzemeltetett közvetítő szolgáltatás
+(Cloudflare Workers) → az Anthropic (Claude) API. A közvetítő
+szolgáltatás <strong>a kérdést, a kutya adatait és a fájlokat nem
+tárolja</strong>; kizárólag a telepítés-azonosítóhoz tartozó napi
+kérésszámlálót (legfeljebb két napig), valamint a szolgáltatás napi és
+havi összköltségét tartja nyilván, utóbbit azonosító nélkül. Az
+Anthropic a kéréseket a saját adatkezelési szabályai szerint kezeli
+(lásd a 4. pontban lévő hivatkozást).</p>
+<p><strong>A beszélgetések</strong> a készülékeden tárolódnak, a kutya
+naplójának részeként, így a biztonsági mentésbe és a másik telefonra
+történő átvitelbe is bekerülnek. Az „Új beszélgetés" menüponttal
+törölheted őket.</p>
+<p><strong>Fontos:</strong> az asszisztens tájékoztat, nem állít fel
+diagnózist, nem ír fel és nem módosít gyógyszert, és nem helyettesíti az
+állatorvost.</p>
+<h2 id="4b-megosztás-a-saját-ai-alkalmazásoddal">4/B. Megosztás a saját
+AI-alkalmazásoddal</h2>
+<p>A „Megbeszélem a saját AI-ommal" funkcióval a kutyád adatait egy
+szövegfájlba teheted, és <strong>te magad osztod meg</strong> a telefon
+megosztás menüjén át az általad választott alkalmazással (például
+ChatGPT, Gemini, Copilot, Claude), vagy kimásolod a szöveget. Ilyenkor
+az adat <strong>nem halad át a mi szolgáltatásunkon</strong>; a fájlt a
+kiválasztott alkalmazás szolgáltatója kapja meg, és az ő adatkezelési
+szabályai vonatkoznak rá.</p>
+<ul>
+<li><strong>Ami a fájlba kerül:</strong> ugyanaz, mint a 4/A. pontban
+leírt asszisztensnél (a Testreszabásban kikapcsolt témák nélkül), egy
+rövid bevezetővel. Egy kórlap-esetnél, ha kéred, az eset fotói és
+leletei, valamint a kapcsolt tünetek fotói is (legfeljebb 10, a
+legfrissebbek).</li>
+<li><strong>Ami soha nem kerül bele:</strong> a mikrochipszám, a gazdi
+neve és telefonszáma, a profilban megadott állatorvos elérhetősége, a
+séták GPS-útvonala és a kedvenc helyek.</li>
+<li>A funkció ingyenes, és nem kér külön hozzájárulást, mert a
+megosztást minden alkalommal te indítod.</li>
+</ul>
+<h2
+id="4c-mondd-el--rögzítés-bemondással-csak-prémium-előfizetéssel">4/C.
+„Mondd el" – rögzítés bemondással (csak prémium előfizetéssel)</h2>
+<p>A „Mondd el" funkcióval bemondhatod vagy begépelheted, mi történt a
+kutyáddal, és az alkalmazás felkínálja belőle a naplóbejegyzéseket.
+<strong>Semmi nem kerül a naplóba a jóváhagyásod nélkül.</strong></p>
+<ul>
+<li><strong>Diktálás:</strong> a hangot a telefonod saját
+beszédfelismerője alakítja szöveggé (iOS-en az Apple, Androidon a
+telefon beszédszolgáltatása, amely a szolgáltató szerverét is
+használhatja). A hangfelvételt mi nem kapjuk meg és nem tároljuk. A
+mikrofon csak addig hallgat, amíg diktálsz; az engedély nem kötelező,
+gépelve is működik.</li>
+<li><strong>Ami felmegy:</strong> a bemondott (javítható) szöveg, a
+kutya neve, a pillanatnyi időpont, a felület nyelve, a bekapcsolt
+naplótémák listája, valamint az aktív gyógyszer-emlékeztetők neve és
+időpontjai – hogy a modell tudja, mit rögzíthet. Ha egy kórlap-esetből
+indítod, az eset címe és az érintett testtáj is (hogy a bejegyzést az
+esethez igazíthassa). A kutya naplójának többi adata nem megy fel.</li>
+<li><strong>Az adat útja:</strong> ugyanaz, mint a 4. pontban
+(Cloudflare Workers közvetítő → Anthropic, Claude). A közvetítő a
+szöveget nem tárolja; csak a napi kérésszámlálót (legfeljebb két napig)
+és az azonosító nélküli összköltséget tartja nyilván.</li>
+</ul>
+<h2 id="5-lépésszámláló-mozgásadat">5. Lépésszámláló (mozgásadat)</h2>
+<p><strong>Ez a funkció nem használ hálózatot: a mozgásadat nem hagyja
+el a készüléket.</strong> Azért írjuk le mégis külön, mert engedélyt
+kér, és a boltok mozgás-/fitneszadatként tartják nyilván.</p>
+<p>Ha stopperrel indítod a sétát, az alkalmazás a séta <strong>elején és
+végén egy-egy alkalommal</strong> leolvassa a készülék beépített
+lépésszámlálójának állását. A kettő különbségéből megbecsüli a megtett
+távolságot, és azt egy <strong>szerkeszthető mezőben felajánlja</strong>
+– szabadon átírhatod vagy törölheted.</p>
+<ul>
+<li><strong>Nem futunk a háttérben</strong>, és nem tartunk folyamatos
+érzékelő-figyelést; csak a két leolvasás történik.</li>
+<li><strong>Nem gyűjtünk folyamatos aktivitás- vagy
+mozgásadatot</strong>, és a nyers lépésszámot <strong>nem is
+tároljuk</strong>.</li>
+<li><strong>Nem használunk helymeghatározást</strong> a távolság
+megállapításához.</li>
+<li><strong>Nem használjuk a Health Connectet</strong>, és nem olvasunk
+vagy írunk egészségügyi adatot más alkalmazásokból.</li>
+<li>A készüléken csak az általad jóváhagyott <strong>távolság
+(km)</strong> kerül a naplóba, valamint egy származtatott,
+<strong>személyre szabott lépéshossz-érték (méterben)</strong>, amit a
+javításaidból tanulunk, hogy a következő becslés pontosabb legyen.</li>
+<li>Ez az adat <strong>nem megy fel az AI-funkciókhoz</strong> sem, és
+nem használjuk hirdetéshez, elemzéshez vagy profilalkotáshoz.</li>
+</ul>
+<p><strong>Az engedély nem kötelező.</strong> Ha megtagadod, vagy a
+készülékedben nincs lépésszámláló érzékelő, minden más funkció
+változatlanul működik – ilyenkor a távolság mezője üresen marad, és
+kézzel töltheted ki. Az engedélyt legfeljebb egyszer kérjük, és nem
+kérjük újra, ha nemet mondtál.</p>
+<h2 id="5a-térképes-séta-gps">5/A. Térképes séta (GPS)</h2>
+<p>A „Térképes séta" funkció csak akkor használ helymeghatározást, ha te
+indítod a sétát térképes módban. Közben az alkalmazás rögzíti a megtett
+útvonalat, és ebből számolja a távolságot és az időt. A séta alatt a
+kijelző zárva is lehet; ilyenkor Androidon a „Séta folyamatban"
+értesítés, iOS-en a rendszer helyhasználat-jelzése látszik. A séta
+befejezésekor vagy megállításakor a mérés leáll.</p>
+<ul>
+<li><strong>Mit tárolunk:</strong> az egyszerűsített útvonalat, a
+távolságot, az időt, valamint azokat a „kedvenc helyeket", ahol a séták
+során hosszabb ideig időztetek. Mindez kizárólag a telefonodon, a napló
+része.</li>
+<li><strong>Mit nem küldünk el sehova:</strong> az útvonal és a kedvenc
+helyek nem kerülnek szerverre, és nem kerülnek bele az AI-funkciókba
+sem.</li>
+<li><strong>Megosztás:</strong> a megosztható sétakártyán csak az
+útvonal rajza látszik; térkép, utcanév vagy városnév nincs rajta, hogy
+az otthonod helye ne derüljön ki.</li>
+<li><strong>Biztonsági mentés és átvitel:</strong> az útvonal és a
+kedvenc helyek a biztonsági mentés és a másik telefonra történő átvitel
+(QR) részei, mint a napló többi adata.</li>
+<li><strong>Térkép megjelenítése:</strong> a térképet a Google Maps
+jeleníti meg, ehhez az alkalmazás hálózati kapcsolatot használ. A térkép
+szolgáltatójára a Google adatvédelmi szabályzata vonatkozik (lásd az 1.
+pontot).</li>
+<li><strong>Engedély:</strong> a helyengedélyt az első térképes séta
+indításakor kérjük. Nem kötelező: engedély nélkül a stopperes és a kézi
+rögzítés változatlanul működik. Az engedélyt bármikor visszavonhatod a
+készülék beállításaiban.</li>
+<li><strong>Törlés:</strong> egy séta törlésével az útvonala is
+törlődik; a kedvenc helyek külön átnevezhetők és elrejthetők.</li>
+</ul>
+<h2 id="5b-kórlap-és-gyógyszer-emlékeztetők">5/B. Kórlap és
+gyógyszer-emlékeztetők</h2>
+<p><strong>Ezek a funkciók nem használnak hálózatot</strong> (kivéve, ha
+az asszisztenst vagy a lelet-kiolvasást használod, lásd a 4/A.
+pontot).</p>
+<ul>
+<li><strong>Kórlap:</strong> az esetek, bejegyzések, laborértékek,
+valamint a csatolt fotók és PDF-ek a készüléken, az alkalmazás saját
+mappájában tárolódnak, és a biztonsági mentés és a másik telefonra
+történő átvitel részei. Egy csatolmány vagy bejegyzés törlésével a fájl
+is törlődik.</li>
+<li><strong>Gyógyszer-emlékeztetők:</strong> az adagolási terveket és a
+beadások jelölését a készülék tárolja; az emlékeztetőket a telefon
+helyben ütemezi, és az értesítés gombjait („Beadva", „10 perc múlva",
+„Kihagyom") is a telefon dolgozza fel. Semmi nem megy szerverre.</li>
+<li><strong>Állatorvosi lap (PDF):</strong> ha elkészíted és megosztod,
+a megosztás a te döntésed, a rendszer megosztási menüjén keresztül
+történik.</li>
+</ul>
+<h2 id="6-közösségi-oldalaink-megnyitása">6. Közösségi oldalaink
+megnyitása</h2>
+<p>A Profil és a főképernyő alján lévő Facebook- és TikTok-gomb
+megnyitja a megfelelő alkalmazást vagy weboldalt. <strong>Ilyenkor
+semmilyen adatot nem küldünk fel rólad vagy a kutyádról</strong> – az
+alkalmazás csupán megnyit egy címet. A megnyitott szolgáltatásra
+onnantól annak saját adatkezelése vonatkozik:</p>
+<ul>
+<li>Meta (Facebook): <a
+href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a></li>
+<li>TikTok: <a
+href="https://www.tiktok.com/legal/privacy-policy">https://www.tiktok.com/legal/privacy-policy</a></li>
+</ul>
+<h2 id="7-hirdetések-az-ingyenes-verzióban-google-admob">7. Hirdetések
+az ingyenes verzióban (Google AdMob)</h2>
+<p>Az ingyenes verzióban a főképernyők alján egy hirdetési sáv látható,
+a játékban pedig önként megnézhető jutalmazott videó (+5 pálya). A
+hirdetéseket a <strong>Google AdMob</strong> szolgáltatja (Google
+Ireland Limited).</p>
+<ul>
+<li><strong>Hozzájárulás:</strong> az Európai Gazdasági Térségben és az
+Egyesült Királyságban az első indításkor a Google hozzájárulás-kezelője
+(UMP) kéri a hozzájárulásodat. iOS-en ezután az Apple „Követés
+engedélyezése" (ATT) ablaka jelenhet meg. Ha nem járulsz hozzá, nem
+személyre szabott hirdetéseket láthatsz.</li>
+<li><strong>Amit a Google kezel:</strong> a hirdetések megjelenítéséhez
+és méréséhez a Google eszközadatokat (pl. típus, operációs rendszer,
+nyelv), az IP-címet, a hirdetési azonosítót (Android: Advertising ID;
+iOS: IDFA, csak engedéllyel) és a hirdetésekkel kapcsolatos
+interakciókat kezelheti.</li>
+<li><strong>Amit soha nem adunk át:</strong> a kutyád adatait, a
+naplódat, a fotóidat, a helyadatodat.</li>
+<li><strong>A hozzájárulás módosítása:</strong> Profil → Beállítások →
+<em>Adatvédelmi beállítások (reklám)</em>. iOS-en a követési engedély a
+Beállítások → Adatvédelem → Követés menüben is visszavonható; Androidon
+a hirdetési azonosító a rendszerbeállításokban törölhető vagy
+cserélhető.</li>
+<li><strong>Prémiummal</strong> nincs hirdetés, és a hirdetési modul nem
+indul el.</li>
+</ul>
+<p>A Google adatkezeléséről: <a
+href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>
+és <a
+href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<hr />
+<h2 id="engedélyek">Engedélyek</h2>
+<h3 id="android">Android</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Engedély</th>
+<th>Miért szükséges</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RECORD_AUDIO</td>
+<td>A „Mondd el" diktálásához, csak amíg diktálsz. A hangot nem
+tároljuk. Megtagadható</td>
+</tr>
+<tr class="even">
+<td>CAMERA</td>
+<td>Fotók készítéséhez a tünetnapló, az emlékek és a kórlap funkcióhoz,
+valamint az adatmegosztó és a családi meghívó QR-kódjának
+beolvasásához</td>
+</tr>
+<tr class="odd">
+<td>READ_MEDIA_IMAGES / READ_MEDIA_VIDEO /
+READ_MEDIA_VISUAL_USER_SELECTED</td>
+<td>Meglévő fotók kiválasztásához a galériából</td>
+</tr>
+<tr class="even">
+<td>READ_EXTERNAL_STORAGE</td>
+<td>Régebbi Android verziókon fotók eléréséhez</td>
+</tr>
+<tr class="odd">
+<td>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</td>
+<td>A „Kutyabarát helyek a közelben" funkcióhoz a funkció használata
+közben, valamint a térképes séta útvonalának méréséhez</td>
+</tr>
+<tr class="even">
+<td>FOREGROUND_SERVICE / FOREGROUND_SERVICE_LOCATION</td>
+<td>A térképes séta mérése zárt kijelzővel is, „Séta folyamatban"
+értesítéssel; csak az általad indított séta alatt</td>
+</tr>
+<tr class="odd">
+<td>ACTIVITY_RECOGNITION</td>
+<td>A séta végén felajánlott távolság becsléséhez, a beépített
+lépésszámláló két leolvasásával. A mozgásadat nem hagyja el a
+készüléket. Megtagadható</td>
+</tr>
+<tr class="even">
+<td>INTERNET</td>
+<td>A térkép, a közeli helyek, az AI-összefoglaló, az asszisztens és
+(ingyenes verzióban) a hirdetések eléréséhez</td>
+</tr>
+<tr class="odd">
+<td>AD_ID (com.google.android.gms.permission.AD_ID)</td>
+<td>Az ingyenes verzió hirdetéseihez (Google AdMob), a 7. pont szerint.
+Prémiummal nem használjuk</td>
+</tr>
+<tr class="even">
+<td>ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE</td>
+<td>A másik telefonnal történő adatmegosztáshoz: a közös Wi-Fi-kapcsolat
+felismeréséhez</td>
+</tr>
+<tr class="odd">
+<td>POST_NOTIFICATIONS</td>
+<td>Emlékeztetők megjelenítéséhez (védelmek lejárata, események,
+gyógyszer-emlékeztetők, heti összefoglaló)</td>
+</tr>
+<tr class="even">
+<td>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</td>
+<td>Hogy az emlékeztetők a beállított időpontban érkezzenek</td>
+</tr>
+<tr class="odd">
+<td>RECEIVE_BOOT_COMPLETED</td>
+<td>Hogy az emlékeztetők újraindítás után is megmaradjanak</td>
+</tr>
+<tr class="even">
+<td>WAKE_LOCK</td>
+<td>Az értesítések megbízható kézbesítéséhez</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ios">iOS</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Engedély</th>
+<th>Miért szükséges</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kamera</td>
+<td>Fotók készítéséhez a profilhoz, emlékekhez, tünetnaplóhoz és
+kórlaphoz, valamint az adatmegosztó és a családi meghívó QR-kódjának
+beolvasásához</td>
+</tr>
+<tr class="even">
+<td>Fotótár</td>
+<td>Meglévő képek kiválasztásához, illetve exportált dokumentumok
+mentéséhez</td>
+</tr>
+<tr class="odd">
+<td>Helymeghatározás</td>
+<td>A „Kutyabarát helyek a közelben" funkcióhoz, valamint a térképes
+séta méréséhez; háttérben csak az általad indított séta alatt</td>
+</tr>
+<tr class="even">
+<td>Helyi hálózat</td>
+<td>A másik telefonnal történő közvetlen adatmegosztáshoz</td>
+</tr>
+<tr class="odd">
+<td>Mozgás és fitnesz</td>
+<td>A séta végén felajánlott távolság becsléséhez, a beépített
+lépésszámláló két leolvasásával. A mozgásadat nem hagyja el a
+készüléket. Megtagadható</td>
+</tr>
+<tr class="even">
+<td>Mikrofon és beszédfelismerés</td>
+<td>A „Mondd el" diktálásához, csak amíg diktálsz. Megtagadható</td>
+</tr>
+<tr class="odd">
+<td>Értesítések</td>
+<td>Emlékeztetők megjelenítéséhez (köztük a
+gyógyszer-emlékeztetőkhöz)</td>
+</tr>
+<tr class="even">
+<td>Követés (App Tracking Transparency)</td>
+<td>Csak az ingyenes verzióban: személyre szabottabb hirdetésekhez.
+Megtagadható; ilyenkor nem személyre szabott hirdetések jelennek
+meg</td>
+</tr>
+</tbody>
+</table>
+<p>Az alkalmazás minden engedélyt csak az adott funkció használatakor
+kér, és bármelyik megtagadható – ilyenkor csak az érintett funkció nem
+lesz elérhető, a napló többi része változatlanul működik.</p>
+<h2 id="az-adataid-törlése-és-kezelése">Az adataid törlése és
+kezelése</h2>
+<p>Mivel a naplód a saját eszközödön van, teljes egészében a te kezedben
+van:</p>
+<ul>
+<li><strong>Törlés:</strong> az alkalmazás eltávolításával, vagy a
+rendszerbeállításokban az alkalmazás adatainak törlésével minden adat
+véglegesen megszűnik.</li>
+<li><strong>Mentés és hordozás:</strong> a Profil → Biztonsági mentés
+funkcióval bármikor kimentheted és visszatöltheted az adataidat.</li>
+<li><strong>Családi megosztás:</strong> a Családi megosztás képernyőn
+bármikor kiléphetsz; gazdaként megszüntetheted a megosztást, ilyenkor a
+szerverről minden azonnal törlődik.</li>
+<li><strong>Az AI-funkcióknál</strong> nem jön létre nálunk olyan
+nyilvántartás, amelyből téged vagy a kutyádat azonosítani lehetne; a
+telepítés-azonosítóhoz tartozó napi számláló legfeljebb két nap után
+magától törlődik. Az asszisztenssel folytatott beszélgetések a
+készülékeden vannak, és az „Új beszélgetés" menüponttal törölhetők.</li>
+<li><strong>A lépésszámlálóból tanult lépéshossz-érték</strong> szintén
+a készüléken van, és az alkalmazás törlésével eltűnik. Az engedélyt
+bármikor visszavonhatod a rendszerbeállításokban – onnantól nem ajánlunk
+többé távolságot.</li>
+</ul>
+<p>Ha kérdésed vagy kérésed van az adataiddal kapcsolatban, írj a lenti
+e-mail-címre.</p>
+<h2 id="gyermekek-adatvédelme">Gyermekek adatvédelme</h2>
+<p>Az alkalmazás nem gyűjt adatot 13 év alatti gyermekektől, és nem
+irányul kifejezetten gyermekeknek.</p>
+<h2 id="a-nyilatkozat-változásai">A nyilatkozat változásai</h2>
+<p>Ha a jövőben olyan funkció kerül az alkalmazásba, amely új
+adatkezeléssel jár, ezt a nyilatkozatot frissítjük, és a fenti „Utolsó
+frissítés" dátumot módosítjuk. Lényeges változásról az alkalmazásban is
+tájékoztatunk.</p>
+<h2 id="kapcsolat">Kapcsolat</h2>
+<p>Ha kérdésed van az adatvédelmi nyilatkozattal kapcsolatban, kérjük
+vedd fel a kapcsolatot az alkalmazás fejlesztőjével:</p>
+<p><strong>Fejes Sándor</strong> <a
+href="mailto:sandorfejes88@gmail.com">sandorfejes88@gmail.com</a></p>
+<hr />
+<p><em>Ez az adatvédelmi nyilatkozat a Google Play Store és az Apple App
+Store követelményeinek megfelelően készült.</em></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+:root { --bg:#fffaf3; --fg:#2b2622; --muted:#6b625a; --accent:#b4582a; --card:#ffffff; --line:#eadfd2; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1d1a17; --fg:#efe8e1; --muted:#b0a69c; --accent:#f0915c; --card:#26221e; --line:#3a332d; }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+a { color:var(--accent); overflow-wrap:anywhere; }
+h1 { line-height:1.2; }
+h2 { margin-top:2em; }
+.vissza { font-size:14px; }
+.doc table { border-collapse:collapse; width:100%; display:block; overflow-x:auto; }
+.doc th, .doc td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+.kartya { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin:20px 0; }
+.kartya h2 { margin-top:0; }
+.gombok a { display:inline-block; margin:4px 8px 4px 0; padding:8px 14px; border:1px solid var(--accent); border-radius:8px; text-decoration:none; }
+footer { color:var(--muted); font-size:14px; margin-top:40px; }
