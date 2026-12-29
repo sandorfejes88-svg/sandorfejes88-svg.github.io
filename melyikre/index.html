@@ -11,18 +11,18 @@
 <meta property="og:locale" content="hu_HU">
 <link rel="icon" href="ikon.png">
 <style>
-  :root { color-scheme: light dark; --hatter: #f4fcf8; --tinta: #062b20; --halk: #3f6657; --zold: #07734f; --vonal: #d5ebe1; --lap: #fff; }
-  @media (prefers-color-scheme: dark) { :root { --hatter: #03130e; --tinta: #ecfff7; --halk: #9ccbb8; --zold: #46e6b0; --vonal: #16392d; --lap: #0a261d; } }
+  :root { color-scheme: light dark; --hatter: #f3f6fd; --tinta: #0e1830; --halk: #4a5876; --kiemelt: #7a5a16; --vonal: #d5deef; --lap: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --hatter: #0a1019; --tinta: #f2f5fc; --halk: #a5b0c8; --kiemelt: #e6cd95; --vonal: #2a3754; --lap: #141f34; } }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--hatter); color: var(--tinta); font: 17px/1.6 "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif; }
-  .fent { background: linear-gradient(160deg, #3fae8b, #0b7a56 45%, #045139); color: #fff; }
+  .fent { background: linear-gradient(160deg, #35508a, #1c2c50 45%, #0a1019); color: #fff; }
   .fent > div { max-width: 1000px; margin: 0 auto; padding: 44px 20px 48px; display: grid; gap: 36px; align-items: center; }
   .nev { display: flex; align-items: center; gap: 14px; font-weight: 800; font-size: 1.35rem; }
   .nev img { width: 64px; height: 64px; border-radius: 15px; }
   h1 { font-size: clamp(2.1rem, 6.4vw, 3.3rem); line-height: 1.08; letter-spacing: -.02em; font-weight: 800; margin: 26px 0 14px; text-wrap: balance; }
   .fent p { margin: 0; max-width: 32em; font-size: 1.1rem; }
-  .fent .hamarosan { margin-top: 24px; font-weight: 700; color: #ffd979; }
-  .kep { display: block; width: 100%; height: auto; border-radius: 30px; border: 4px solid #fff; background: #fff; }
+  .fent .hamarosan { margin-top: 24px; font-weight: 700; color: #f0d99c; }
+  .kep { display: block; width: 100%; height: auto; border-radius: 30px; border: 4px solid #dcc08a; background: #0a1019; }
   .fent .kep { max-width: 290px; margin: 0 auto; }
   main { max-width: 1000px; margin: 0 auto; padding: 52px 20px 24px; }
   .resz { display: grid; gap: 28px; align-items: center; margin-bottom: 60px; }
@@ -33,7 +33,7 @@
   li { margin-bottom: 6px; }
   .tudni { background: var(--lap); border: 1px solid var(--vonal); border-radius: 20px; padding: 22px 24px; color: var(--halk); font-size: .95rem; }
   .tudni p { margin: 0 0 10px; } .tudni p:last-child { margin: 0; }
-  a { color: var(--zold); }
+  a { color: var(--kiemelt); }
   footer { max-width: 1000px; margin: 0 auto; padding: 20px 20px 48px; color: var(--halk); font-size: .92rem; display: flex; flex-wrap: wrap; gap: 6px 24px; }
   @media (min-width: 760px) {
     .fent > div { grid-template-columns: 1.35fr 1fr; padding: 60px 20px; }
@@ -47,8 +47,8 @@
   <div>
     <div class="nev"><img src="ikon.png" alt="" width="64" height="64">Melyikre</div>
     <h1>Melyik streamingre fizess elő jövő hónapban?</h1>
-    <p>Jelöld be, milyen filmeket és sorozatokat néznél meg. A Melyikre a saját listádból kiszámolja, melyikre érdemes legközelebb előfizetned, és mikor mondhatod le.</p>
-    <p class="hamarosan">Hamarosan iPhone-ra és Androidra.</p>
+    <p>Jelöld be, milyen filmeket és sorozatokat néznél meg. A Melyikre a saját listádból kiszámolja, melyikre érdemes legközelebb előfizetned.</p>
+    <p class="hamarosan"><a href="https://apps.apple.com/hu/app/id6851173902" style="color: inherit">Letöltés iPhone-ra az App Store-ból</a><br>Androidra hamarosan jön.</p>
   </div>
   <img class="kep" src="kep01.jpg" alt="A Tervem lap: januárban a Disney+ a javaslat, négy címmel a listáról" width="660" height="1434">
 </div></header>
@@ -68,8 +68,7 @@
       <ul>
         <li>ha új évada kerül fel a sorozatodnak,</li>
         <li>ha megjött a magyar szinkron, amit vártál,</li>
-        <li>ha hamarosan lekerül valami a listádról,</li>
-        <li>ha ideje lemondani egy előfizetést.</li>
+        <li>ha hamarosan lekerül valami a listádról.</li>
       </ul>
       <p>Regisztráció nincs. A listád a telefonodon marad.</p>
     </div>
