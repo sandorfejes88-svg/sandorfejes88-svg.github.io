@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Házalni és harapni tilos! – No Zombie Gets In, ingyenes iPhone-játék</title>
+<meta name="description" content="Magyar zombis játék: hajnalig véded a házat. 60 éjszaka, magyarul, ingyen, iPhone-ra és iPadre. 18 éven felülieknek.">
+<meta name="theme-color" content="#1d120b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:site_name" content="No Zombie Gets In">
+<meta property="og:title" content="Házalni és harapni tilos!">
+<meta property="og:description" content="Zombiktól véded a házat hajnalig. Az ürügyeiknek ne dőlj be! Ingyenes magyar játék, iPhone-ra és iPadre.">
+<meta property="og:url" content="https://sandorfejes88-svg.github.io/nozombiegetsin/hu.html">
+<meta property="og:image" content="https://sandorfejes88-svg.github.io/nozombiegetsin/kepek/megoszto.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deszkaajtó kukucskálóján át egy sárga kendős zombi néz be, mellette tábla: Házalni és harapni tilos!">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sandorfejes88-svg.github.io/nozombiegetsin/hu.html">
+<link rel="icon" href="kepek/ikon-64.png" type="image/png">
+<link rel="preload" href="betu/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="kepek/z-k1.webp" as="image">
+<style>
+@font-face{font-family:Archivo;src:url(betu/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(betu/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0150-0151,U+0170-0171}
+:root{--fa:#1d120b;--krem:#f8f0dd;--tinta:#21160f;--rez:#eab04a;--piros:#c4211a;--ej:#101915;--sv:100vh;--also:env(safe-area-inset-bottom,0px)}
+@supports(height:1svh){:root{--sv:100svh}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--fa)}
+body{margin:0;background:var(--ej);color:#e6e2d3;font:500 17px/1.47 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+h1,h2,h3,p,ul{margin:0;padding:0}
+img{display:block}
+.rejt-sz{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* gomb: a játék vörös gombja */
+.gomb{display:flex;align-items:center;justify-content:center;gap:14px;min-height:68px;padding:9px 20px 10px;background:linear-gradient(#dc3226,#b01811);color:#fff8ea;border-radius:15px;box-shadow:0 0 0 2px #2a0603,inset 0 2px 0 rgba(255,205,180,.5),0 6px 0 2px #5c0b07,0 14px 26px rgba(0,0,0,.5);font-weight:850;font-size:1.42rem;line-height:1.1;text-align:left;text-decoration:none;text-shadow:0 1px 2px rgba(60,0,0,.55);-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .1s,box-shadow .1s}
+.gomb svg{flex:none;width:30px;height:30px}
+.gomb b,.gomb i{display:block;font-style:normal;font-weight:inherit;white-space:nowrap}
+.gomb i{font-size:.72em;font-weight:650;margin-top:1px}
+.gomb:active{transform:translateY(5px);box-shadow:0 0 0 2px #2a0603,inset 0 2px 0 rgba(255,205,180,.4),0 1px 0 2px #5c0b07}
+.gomb:focus-visible{outline:4px solid #fff;outline-offset:5px}
+@media(hover:hover){.gomb:hover{background:linear-gradient(#ea4133,#bd1d15)}}
+
+/* az ajtó */
+.ajto{position:relative;isolation:isolate;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:calc(8px + env(safe-area-inset-top,0px)) 18px 10px;background:url(kepek/deszka.webp) 50% 0/405px 570px var(--fa);text-align:center;--d:clamp(165px,min(82vw,var(--sv) - 392px),430px)}
+.ajto::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(95% 52% at 50% 47%,rgba(255,176,84,.20),rgba(10,5,2,0) 55%,rgba(8,4,2,.72) 100%)}
+.nev{display:inline-flex;align-items:center;gap:9px;font-weight:750;font-size:1.02rem;color:#f4dcae;text-shadow:0 2px 3px #000}
+.nev img{width:34px;height:34px;border-radius:8px;box-shadow:0 0 0 1.5px #c08f3f}
+
+/* zománctábla */
+h1{position:relative;width:max-content;margin:8px auto 0;padding:9px 27px 10px;border-radius:9px;rotate:-1.3deg;color:var(--tinta);background:radial-gradient(circle at 0 100%,#8a4b22 0 5px,rgba(138,75,34,.35) 7px,transparent 11px),radial-gradient(circle at 78% 0,#8a4b22 0 3px,transparent 6px),radial-gradient(circle at 100% 62%,#8a4b22 0 4px,transparent 7px),linear-gradient(168deg,#fffaea,#f1e5c8 70%,#dfcfa8);box-shadow:inset 0 0 0 3px #fff9e8,inset 0 0 0 5.5px var(--tinta),0 2px 0 #7c6a48,0 9px 18px rgba(0,0,0,.65);font-weight:900;font-stretch:66%;text-transform:uppercase;line-height:.96;letter-spacing:.005em}
+h1 span{display:block;white-space:nowrap;font-size:clamp(1.72rem,9.6vw,2.8rem);word-spacing:.07em}
+h1 .n{color:var(--piros);font-size:clamp(2.2rem,12.2vw,3.7rem);font-stretch:104%}
+h1::before,h1::after{content:"";position:absolute;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;background:linear-gradient(35deg,transparent 43%,#3a2c1c 44% 56%,transparent 57%),radial-gradient(circle at 35% 30%,#fbe6b4,#9b7738);box-shadow:0 1px 2px rgba(0,0,0,.7)}
+h1::before{left:10px}h1::after{right:10px}
+
+/* magyar játék: szalag a tábla alatt, és külön rész lejjebb */
+.hu{position:relative;z-index:2;display:inline-flex;align-items:center;gap:11px;margin:-5px auto 0;padding:7px 17px 8px;border-radius:8px;background:#fffdf5;color:#21160f;box-shadow:0 0 0 2.5px #21160f,0 7px 15px rgba(0,0,0,.6);font-weight:900;font-size:1.22rem;line-height:1.1;white-space:nowrap;rotate:.8deg}
+.zaszlo{flex:none;width:31px;height:21px;border-radius:2px;background:linear-gradient(#cd2a3e 33.3%,#fff 33.3% 66.6%,#436f4d 66.6%);box-shadow:0 0 0 1.5px #21160f}
+.itthon{max-width:440px;margin:0 auto 58px;text-align:center}
+.itthon .zaszlo{display:block;width:72px;height:48px;margin:0 auto 17px;border-radius:4px;box-shadow:0 0 0 2px #0a0604,0 7px 16px rgba(0,0,0,.55);rotate:-3deg}
+.itthon h2{font-size:2.35rem;margin-bottom:9px}
+.itthon p{font-size:1.08rem;text-wrap:balance}
+
+/* kukucskáló */
+.lyuk{position:relative;flex:none;width:var(--d);height:var(--d);margin:13px 0 19px;border-radius:50%;box-shadow:0 14px 34px 6px rgba(0,0,0,.65)}
+.lyuk::after{content:"";position:absolute;inset:-3.4%;border-radius:50%;pointer-events:none;background:conic-gradient(from 210deg,#6b4515,#ffdf93 12%,#c48a32 22%,#7a5019 42%,#4c300e 55%,#b57e2c 70%,#f6cd78 80%,#6b4515);-webkit-mask:radial-gradient(closest-side,transparent 92.6%,#000 93.2%);mask:radial-gradient(closest-side,transparent 92.6%,#000 93.2%)}
+.benn{position:absolute;inset:0;overflow:hidden;border-radius:50%;background:url(kepek/udvar.webp) 50%/104% 104% #26352f;-webkit-mask-image:radial-gradient(#000,#000);mask-image:radial-gradient(#000,#000)}
+.alak,.alak img{position:absolute;inset:0;width:100%;height:100%}
+.alak{transform-origin:50% 92%}
+.szaj{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background-repeat:no-repeat;background-size:200% 100%;opacity:0}
+.eso{position:absolute;inset:-30% 0 0;opacity:.34;background:linear-gradient(97deg,transparent 48.5%,#cfe0e6 49.6% 50.2%,transparent 51.4%) 0 0/67px 190px,linear-gradient(97deg,transparent 48.7%,#cfe0e6 49.7% 50.1%,transparent 51%) 31px 70px/103px 260px;-webkit-mask-image:repeating-linear-gradient(180deg,#000 0 46px,transparent 74px 128px);mask-image:repeating-linear-gradient(180deg,#000 0 46px,transparent 74px 128px)}
+.benn::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 34px 12px rgba(0,0,0,.85),inset 0 6px 16px 5px #000}
+.fedel{position:absolute;inset:0;display:grid;place-items:center;padding:0 8%;transform:translateY(-102%);background:radial-gradient(circle at 50% 50%,rgba(255,190,100,.24),rgba(0,0,0,.25) 75%),url(kepek/deszka.webp) 30% 20%/405px 570px #4a2c19;border-bottom:7px solid #c08f3f;color:#ffd583;font-weight:900;font-stretch:80%;font-size:calc(var(--d)*.16);line-height:1.02;text-shadow:0 3px 0 #1a0d05,0 0 14px #000;text-wrap:balance}
+.bub{position:absolute;z-index:3;left:50%;bottom:-13px;translate:-50% 0;width:max-content;white-space:nowrap;padding:9px 17px 10px;border-radius:15px;background:var(--krem);color:var(--tinta);box-shadow:0 0 0 3px var(--tinta),0 8px 18px rgba(0,0,0,.6);font-weight:850;font-size:1.28rem;line-height:1.1;transform-origin:50% 0}
+.bub::before{content:"";position:absolute;left:50%;top:-16px;width:26px;height:17px;margin-left:-13px;background:linear-gradient(var(--krem),var(--krem)) 50% 100%/100% 100%;clip-path:polygon(50% 0,100% 100%,0 100%);filter:none}
+.koppint{display:none;position:absolute;inset:0;z-index:4;width:100%;border:0;border-radius:50%;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.js .koppint{display:block}
+.koppint:focus-visible{outline:4px solid #fff;outline-offset:8px}
+
+.lent{width:100%;max-width:430px}
+.al{margin:0 auto 10px;max-width:24em;font-weight:600;font-size:1.05rem;line-height:1.34;color:#fbf1dc;text-wrap:balance;text-shadow:0 1px 4px #000,0 0 12px rgba(0,0,0,.7)}
+.ap{margin-top:15px;font-size:.93rem;font-weight:650;color:#ecd9b4;text-shadow:0 1px 4px #000}
+.ap b{display:inline-block;padding:0 6px;border:1.5px solid currentColor;border-radius:5px;font-weight:800;line-height:1.35}
+
+/* odakint */
+.kint{position:relative;border-top:13px solid #0a0604;background:linear-gradient(rgba(255,186,92,.20),rgba(255,186,92,0) 130px),radial-gradient(110% 420px at 50% 0,#27382f,transparent),var(--ej);padding:44px 18px 0}
+.sor{max-width:440px;margin:0 auto;display:grid;gap:60px}
+.mond{display:flex;align-items:center;gap:15px;margin:0 2px 15px}
+.mond img{flex:none;width:68px;height:68px;border-radius:50%;box-shadow:0 0 0 4px #b17d2f,0 0 0 5.5px #3c260b,0 5px 12px rgba(0,0,0,.6)}
+.mond p{position:relative;padding:9px 15px 10px;border-radius:14px;background:var(--krem);color:var(--tinta);font-weight:800;font-size:1.12rem;line-height:1.16}
+.mond p::before{content:"";position:absolute;left:-12px;top:50%;width:13px;height:20px;margin-top:-10px;background:inherit;clip-path:polygon(0 50%,100% 0,100% 100%)}
+.ablak{position:relative;padding:11px;background:url(kepek/deszka.webp) 0 0/300px 420px #3b2415;border-radius:5px;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.6),inset 0 2px 0 1px rgba(255,200,130,.25),0 12px 28px rgba(0,0,0,.55)}
+.ablak img{width:100%;height:auto;border-radius:2px;box-shadow:0 0 0 2px #120a05}
+h2{font-weight:900;font-stretch:84%;word-spacing:.07em;font-size:2rem;line-height:1.04;letter-spacing:-.003em;color:#ffcf74;text-wrap:balance}
+.eset h2{margin:19px 2px 8px}
+.eset>p{margin:0 2px;text-wrap:pretty}
+
+/* 60-as házszám és a telefon */
+.hatvan{max-width:440px;margin:72px auto 0;text-align:center}
+.szam{display:inline-block;padding:3px 24px 4px;border-radius:11px;background:linear-gradient(160deg,#2c5aa8,#17387a);color:#fff;box-shadow:inset 0 0 0 3px #17387a,inset 0 0 0 5.5px #fff,0 8px 18px rgba(0,0,0,.55);font-weight:850;font-stretch:88%;font-size:4rem;line-height:1.12;rotate:2deg}
+.szam small{display:block;margin-top:-7px;padding-bottom:7px;font-size:1.1rem;font-weight:750;font-stretch:100%;line-height:1.1}
+.hatvan h2{margin:17px 0 8px}.hatvan p,.ki>p{text-wrap:balance}
+.tel{margin:22px -8px 0;padding:8px 13px;border-radius:25px;background:#050706;box-shadow:0 0 0 2px #5d625e,0 0 0 4px #171a18,0 16px 34px rgba(0,0,0,.6)}
+.tel img{width:100%;height:auto;border-radius:15px}
+
+/* ki nyit ajtót */
+.ki{max-width:440px;margin:72px auto 0}
+.ki h2{text-align:center;margin-bottom:20px}
+.tablak{list-style:none;display:grid;gap:13px}
+.tablak li{position:relative;padding:12px 30px 13px;border-radius:7px;background:linear-gradient(172deg,#f4d48c,#cf9a42 48%,#b17c2c);box-shadow:inset 0 0 0 1.5px #ffeab6,inset 0 0 0 3px #7c5317,0 6px 14px rgba(0,0,0,.5);color:#2a1906;text-align:center;line-height:1.25;font-weight:600}
+.tablak li::before,.tablak li::after{content:"";position:absolute;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0c4,#6e4a15);box-shadow:0 0 0 1px rgba(60,35,5,.6)}
+.tablak li::before{left:12px}.tablak li::after{right:12px}
+.tablak h3{margin:0;font-weight:900;font-stretch:88%;font-size:1.3rem;line-height:1.15}
+.ki>p{margin-top:16px;text-align:center}
+
+/* zárás */
+.zar{position:relative;margin:70px -18px 0;text-align:center}
+.zar>img{width:100%;max-width:760px;height:auto;margin:0 auto;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent)}
+.zar .be{position:relative;max-width:466px;margin:-46px auto 0;padding:0 18px}
+.zar h2{font-size:2.75rem;text-shadow:0 3px 0 #0a0f0c,0 0 22px #0a0f0c;margin-bottom:18px}
+.zar .ap{text-shadow:none}
+.zar .kis{margin-top:13px;font-size:.92rem;color:#b4bdb2;text-wrap:balance}
+footer{max-width:560px;margin:0 auto;padding:30px 20px 30px;text-align:center;font-size:.87rem;color:#a5aea3}
+footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:0 8px;margin-bottom:6px}
+footer a{padding:10px;color:#f0cf8b;font-weight:650;font-size:.97rem}
+footer a:focus-visible{outline:3px solid var(--rez)}
+
+/* alul maradó gomb */
+.sav{display:none;position:fixed;z-index:20;left:0;right:0;bottom:0;padding:11px 16px calc(15px + var(--also));background:#1a100a;border-top:3px solid #b17d2f;box-shadow:0 -8px 22px rgba(0,0,0,.5)}
+.sav .gomb{max-width:430px;margin:0 auto;min-height:54px;padding:6px 16px 7px;font-size:1.2rem;gap:13px;box-shadow:0 0 0 2px #2a0603,inset 0 2px 0 rgba(255,205,180,.5),0 4px 0 2px #5c0b07}
+.sav .gomb svg{width:24px;height:24px}
+.sav-hely{display:none;height:calc(88px + var(--also))}
+.js .sav,.js .sav-hely{display:block}
+.js .sav{transition:transform .28s cubic-bezier(.2,.8,.3,1),visibility 0s}
+.js .sav.rejt{transform:translateY(105%);visibility:hidden;transition:transform .28s,visibility 0s .28s}
+
+@media(max-width:345px){.hu{font-size:1.02rem;padding:6px 13px 7px}.hu .zaszlo{width:26px;height:18px}.al{font-size:.98rem}.gomb{font-size:1.28rem}.ajto{--d:clamp(150px,min(80vw,var(--sv) - 400px),430px)}.bub{font-size:1.14rem}h2{font-size:1.75rem}.mond p{font-size:1.04rem}.zar h2{font-size:2.35rem}}
+@media(max-width:859px) and (min-height:700px){.nev{font-size:1.14rem}.nev img{width:42px;height:42px;border-radius:10px}.al{font-size:1.14rem;margin-bottom:16px}.gomb{min-height:76px}.bub{font-size:1.42rem}.ajto{--d:clamp(190px,min(86vw,var(--sv) - 412px),430px);padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:26px}.sav .gomb{min-height:54px}}
+@media(min-width:860px){
+ .ajto{--d:min(38vw,74vh,530px);display:grid;grid-template:"f l" auto "a l" auto/minmax(0,1fr) auto;column-gap:70px;justify-content:center;align-content:center;padding:40px max(48px,calc(50vw - 560px));min-height:min(100vh,860px)}
+ .fent{grid-area:f;align-self:end;text-align:center}.lyuk{grid-area:l;align-self:center}.lent{grid-area:a;align-self:start;max-width:none;padding-top:30px}
+ .nev{font-size:1.3rem}.nev img{width:50px;height:50px;border-radius:12px}
+ h1{margin-top:20px;padding:16px 42px 17px}h1 span{font-size:3.5rem}h1 .n{font-size:4.7rem}h1::before{left:17px}h1::after{right:17px}
+ .al{font-size:1.3rem;margin-bottom:24px}.gomb{min-height:82px}.lent .gomb,.zar .gomb{max-width:420px;margin:0 auto;font-size:1.6rem}.ap{font-size:1.05rem;margin-top:22px}
+ .hu{font-size:1.7rem;padding:10px 24px 11px;margin-top:0}.hu .zaszlo{width:42px;height:28px}.itthon{max-width:760px;margin-bottom:76px}.itthon h2{font-size:3rem}.itthon p{font-size:1.25rem}
+ .bub{font-size:1.75rem;padding:13px 24px 14px;bottom:-8px}
+ .kint{padding:66px 40px 0}
+ .sor{max-width:1120px;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+ .mond{min-height:74px}
+ .hatvan{max-width:860px;margin-top:96px}.hatvan h2,.ki h2{font-size:2.7rem}.tel{margin:30px 0 0;padding:14px 22px;border-radius:42px}.tel img{border-radius:24px}
+ .ki{max-width:900px;margin-top:96px}.tablak{grid-template-columns:1fr 1fr;gap:20px}.tablak h3{font-size:1.5rem}.ki>p{font-size:1.1rem}
+ .zar{margin:90px -40px 0}.zar>img{-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent),linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(transparent,#000 14%,#000 80%,transparent),linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-composite:intersect}
+ .zar h2{font-size:3.6rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .alak{animation:imbolyog 5.2s infinite ease-in-out}
+ .js .alak.jon{animation:jon .7s cubic-bezier(.2,.9,.3,1) backwards,imbolyog 5.2s .7s infinite ease-in-out}
+ .szaj{animation:beszel 2.9s .35s step-end both}
+ .eso{animation:esik .62s linear infinite}
+ .fedel{transition:transform .2s cubic-bezier(.5,0,.9,.6)}
+ .zarva .fedel{transition:transform .17s cubic-bezier(.5,0,.9,.6)}
+ .bub{transition:transform .26s cubic-bezier(.3,1.7,.5,1),opacity .1s}
+ .csatt{animation:csatt .34s .15s}
+ .rejtve *{animation-play-state:paused!important}
+}
+.zarva .fedel{transform:none}
+.zarva .bub{transform:scale(.5);opacity:0}
+@keyframes imbolyog{0%,100%{transform:rotate(-1.3deg) scale(1.01)}28%{transform:rotate(1.5deg) scale(1.035) translateY(-.6%)}55%{transform:rotate(.2deg) scale(1.075) translateY(1%)}76%{transform:rotate(1.9deg) scale(1.03)}}
+@keyframes jon{from{transform:rotate(-5deg) translateY(26%) scale(.8)}}
+@keyframes beszel{0%,12%,26%,38%,54%{opacity:1;background-position:100% 0}6%,18%,32%,46%,60%{opacity:1;background-position:0 0}22%,42%,64%,100%{opacity:0}}
+@keyframes esik{to{background-position:-23px 190px,-2px 330px}}
+@keyframes csatt{20%{transform:translateY(5px)}45%{transform:translateY(-3px)}70%{transform:translateY(1px)}}
+</style>
+</head>
+<body>
+<main>
+<header class="ajto">
+  <div class="fent">
+    <div class="nev"><img src="kepek/ikon.webp" alt="" width="42" height="42">No Zombie Gets In</div>
+    <h1><span>Házalni és harapni</span> <span class="n">tilos!</span></h1>
+    <p class="hu"><i class="zaszlo" aria-hidden="true"></i>Magyar játék, magyarul</p>
+  </div>
+  <div class="lyuk">
+    <div class="benn">
+      <div class="alak"><img src="kepek/z-k1.webp" alt="Az ajtó kukucskálóján át egy sárga kendős zombi bámul be" width="620" height="620"><div class="szaj" style="--x:22.74%;--y:56.61%;--w:60%;--h:39.52%;background-image:url(kepek/s-k1.webp)"></div></div>
+      <div class="eso"></div>
+      <div class="fedel" aria-hidden="true"><span>Nem.</span></div>
+    </div>
+    <p class="bub">Villanyóra-leolvasás!</p>
+    <button class="koppint" type="button" aria-label="Nem engedem be, jöhet a következő"></button>
+  </div>
+  <div class="lent">
+    <p class="al">Ebben a játékban zombiktól véded a házat hajnalig. Az ürügyeiknek ne dőlj be!</p>
+    <a class="gomb" data-g href="https://apps.apple.com/hu/app/id6845237274?l=hu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 21h16"/></svg><span><b>Ingyenes letöltés</b> <i>az App Store-ból</i></span></a>
+    <p class="ap">iPhone-ra és iPadre · <b>18+</b></p>
+  </div>
+</header>
+
+<div class="kint">
+  <section class="itthon">
+    <i class="zaszlo" aria-hidden="true"></i>
+    <h2>Ez egy magyar játék.</h2>
+    <p>Itthon készült, és végig magyarul játszhatod. A zombikkal nincs nyelvi akadály. Csak kerítés.</p>
+  </section>
+  <section class="sor" aria-label="Így megy a játék">
+    <article class="eset">
+      <div class="mond"><img src="kepek/fej-k2.webp" alt="Bukósisakos zombi" width="68" height="68" loading="lazy"><p>Csak leteszem a küszöbre.</p></div>
+      <div class="ablak"><img src="kepek/kerites.webp" alt="Játékkép: téglaház homokzsákos őrökkel, villanypásztorral és szögesdróttal, a dróton túl zombik" width="800" height="784" loading="lazy" decoding="async"></div>
+      <h2>Odáig még el kell jutnod.</h2>
+      <p>Palánkot, szögesdrótot és villanypásztort húzol a ház köré. Aki ezen is átjut, az az őreiddel beszéli meg.</p>
+    </article>
+    <article class="eset">
+      <div class="mond"><img src="kepek/fej-k5.webp" alt="Tűzoltósisakos zombi" width="68" height="68" loading="lazy"><p>Jó estét, tűz van?</p></div>
+      <div class="ablak"><img src="kepek/tuz.webp" alt="Játékkép: a ház előtt lángszórós őrök tartják távol a zombikat" width="800" height="784" loading="lazy" decoding="async"></div>
+      <h2>Most már van.</h2>
+      <p>Lángszóró, medvecsapda, aknavető: mindenkit máshogy kell kikísérni. A tűzoltót például hiába gyújtod fel.</p>
+    </article>
+    <article class="eset">
+      <div class="mond"><img src="kepek/fej-k4.webp" alt="Kopasz hentes zombi" width="68" height="68" loading="lazy"><p>A főnököm is kijött.</p></div>
+      <div class="ablak"><img src="kepek/fonok.webp" alt="Játékkép: hatalmas, zöld sapkás főellenfél lép át a villanypásztoron" width="800" height="786" loading="lazy" decoding="async"></div>
+      <h2>Épp vele akartam beszélni.</h2>
+      <p>Néhány éjszakán főellenfél is érkezik. Mire odaér, legyen miből fogadni: amit a műhelyben fejlesztesz, az végig megmarad.</p>
+    </article>
+  </section>
+
+  <section class="hatvan">
+    <div class="szam">60 <small>éjszaka</small></div>
+    <h2>Mindegyiken kopognak.</h2>
+    <p>Futár, hentes, motoros, rohamrendőr, katona: mindnek sürgős, és mindegyik ellen más válik be.</p>
+    <div class="tel"><img src="kepek/jatek.webp" alt="A játék teljes képernyője telefonon: középen a ház, alul a megépíthető palánk, szögesdrót, őrtorony és villanypásztor" width="1180" height="543" loading="lazy" decoding="async"></div>
+  </section>
+
+  <section class="ki">
+    <h2>Kit küldesz ajtót nyitni?</h2>
+    <ul class="tablak">
+      <li><h3>Mesterlövész</h3>Messziről köszön el.</li>
+      <li><h3>Gépágyús</h3>Hosszan és hangosan érvel.</li>
+      <li><h3>Robbantó</h3>Utána új küszöb kell.</li>
+      <li><h3>Építő</h3>Nem nyitja ki. Beszögeli.</li>
+    </ul>
+    <p>Mindegyiknek saját képességfája van.</p>
+  </section>
+
+  <section class="zar">
+    <img src="kepek/sor.webp" alt="Játékkép: esőben zombik állnak sorban a deszkaház ajtaja előtt" width="860" height="1007" loading="lazy" decoding="async">
+    <div class="be">
+      <h2>Te beengednéd?</h2>
+      <a class="gomb" data-g href="https://apps.apple.com/hu/app/id6845237274?l=hu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 21h16"/></svg><span><b>Ingyenes letöltés</b> <i>az App Store-ból</i></span></a>
+      <p class="ap"><b>18+</b> Véres, erőszakos játék, felnőtteknek.</p>
+      <p class="kis">Androidra még nincs kint.</p>
+    </div>
+  </section>
+  <footer>
+    <nav aria-label="Lábléc"><a href="https://docs.google.com/document/d/e/2PACX-1vQrYff3zD_oy0Ti_RWa36eVI_v73XyKfAxYrxu5zsouJswDqlfaCIB4v0Wob79Lp3IwwakfTKlOuxyo/pub">Adatvédelem</a><a href="../apps/">A BSK Studio appjai</a></nav>
+    <p>© 2027 Fejes Sándor · BSK Studio</p>
+  </footer>
+  <div class="sav-hely" aria-hidden="true"></div>
+</div>
+</main>
+<div class="sav rejt"><a class="gomb" href="https://apps.apple.com/hu/app/id6845237274?l=hu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 21h16"/></svg><span><b>Ingyenes letöltés</b> <i>az App Store-ból</i></span></a></div>
+<script>
+(function(d){if(!('IntersectionObserver'in window))return;d.documentElement.classList.add('js');
+var $=function(s){return d.querySelector(s)},sav=$('.sav'),lat=new Set(),
+o=new IntersectionObserver(function(e){e.forEach(function(x){x.isIntersecting?lat.add(x.target):lat.delete(x.target)});sav.classList.toggle('rejt',lat.size>0)},{threshold:.6});
+d.querySelectorAll('[data-g]').forEach(function(g){o.observe(g)});
+// kopognak: [kép, száj helye, ürügy, válasz]
+var K=[['k1',22.74,56.61,60,39.52,'Villanyóra-leolvasás!','Nem.'],['k2',34.84,58.39,30.81,20,'Csomagja érkezett!','Nem rendeltem.'],['k4',28.06,54.19,43.55,29.03,'Vacsorára jöttem.','Tudom.'],['k5',31.77,59.52,37.26,24.52,'Tűzoltóság!','Mindjárt.'],['k6',23.23,54.68,55.48,34.35,'Porszívóbemutató!','Vezeték nélküli?']],
+n=0,ly=$('.lyuk'),al=$('.alak'),b=$('.bub'),f=$('.fedel span'),t,zar=false,kint=true,nyug=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function kep(i){var k=K[i];if(!k.p)k.p=Promise.all(['z-','s-'].map(function(e){return new Promise(function(r){var m=new Image();m.onload=function(){r(1)};m.onerror=function(){r(0)};m.src='kepek/'+e+k[0]+'.webp'})}));return k.p}
+function rak(i){var k=K[i],u=al.cloneNode(true),s=u.querySelector('.szaj');u.querySelector('img').src='kepek/z-'+k[0]+'.webp';u.querySelector('img').alt='Zombi a kukucskáló előtt';s.style.cssText='--x:'+k[1]+'%;--y:'+k[2]+'%;--w:'+k[3]+'%;--h:'+k[4]+'%;background-image:url(kepek/s-'+k[0]+'.webp)';u.classList.add('jon');al.replaceWith(u);al=u;b.textContent=k[5]}
+function var_(ms){clearTimeout(t);if(!nyug)t=setTimeout(function(){kint&&!d.hidden?csuk():var_(900)},ms)}
+function csuk(){if(zar)return;zar=true;clearTimeout(t);f.textContent=K[n][6];ly.classList.add('zarva','csatt');var kov=(n+1)%K.length,v=new Promise(function(r){setTimeout(r,nyug?700:1150)});
+Promise.all([kep(kov),v]).then(function(r){if(r[0][0]&&r[0][1]){n=kov;rak(n)}ly.classList.remove('zarva','csatt');zar=false;kep((n+1)%K.length);var_(3100)})}
+$('.koppint').addEventListener('click',csuk);
+new IntersectionObserver(function(e){kint=e[0].isIntersecting;ly.classList.toggle('rejtve',!kint)},{threshold:.2}).observe(ly);
+addEventListener('load',function(){kep(1);var_(2600)})})(document);
+</script>
+</body>
+</html>
